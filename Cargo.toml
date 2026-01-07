@@ -1,0 +1,10 @@
+[package]
+name = "cache-sim"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rand = "0.9"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = [ "ansi", "env-filter" ] }
+uuid = { version = "1.19", features = [ "v4" ] }
